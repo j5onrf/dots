@@ -1,11 +1,19 @@
 # Hyprdots
 
-<details open><summary>(2026-Nov21) RS Rail <sup>Rust + html</sup></summary>
+<details open><summary>(2026-Dec15) Railbot <sup>Rust UI</sup></summary>
 <p>
-    
-[Noctalia Theme Sync](https://j5onrf.github.io/rs-agent/)
-<img alt="2026-11-21_08-13-48" src="https://github.com/user-attachments/assets/89009214-e2fa-4af4-981c-350c13bf9cfa" />
 
+[RailBot](https://github.com/j5onrf/railbot) is built on the [rs-agent](https://github.com/j5onrf/rs-agent) CLI as a standalone ~7.8 MiB Rust binary. Python is not as fast, and there is no need for heavy Tauri or React. Security and local-first come first.
+
+It embeds `ui.html` (~347 KB) straight into the binary with no npm, no bundler, and no external fonts or CDN calls. Startup is under 1 ms, serving the UI averages 0.25 ms (0.21 to 0.44 ms), and idle memory is 8.36 MiB.
+
+The codebase follows `ponytail-rust.md` to stay small while keeping full features. You get a complete web UI in plain HTML, CSS, and JS that stays fast and easy to customize. Because the base stays lightweight, you can add almost anything you want on top of it.
+
+Every theme lives in its own `.json` file, so you can change colors, borders, corner radii, fonts, chat width, HUD pills, and scrollbars. You can make it look and work how you want.
+
+RailBot is made for me. Try the [live demo](https://j5onrf.github.io/railbot/) and make it for you.
+
+<img width="2560" height="1640" alt="screenshot-2026-12-15_11-13-01-1-default-rounded" src="https://github.com/user-attachments/assets/39a26f58-39b5-4a2c-8073-13fa2b08c944" />
 
 </details>
 
