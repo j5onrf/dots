@@ -16,9 +16,10 @@ RailBot is made for me. Try the [live demo](https://j5onrf.github.io/railbot/) a
 [RailBot Standalone App](https://github.com/j5onrf/railbot)
 <img alt="screenshot-2026-12-15_11-13-01-1-default-rounded" src="https://github.com/user-attachments/assets/39a26f58-39b5-4a2c-8073-13fa2b08c944" />
 
-[Built on Rs-Agent CLI](https://github.com/j5onrf/rs-agent)
+[Aistudio theme.json](https://github.com/j5onrf/rs-agent)
 <img alt="screenshot-2026-12-16_11-23-19-1-default-rounded" src="https://github.com/user-attachments/assets/c82eccbe-bc2e-4b8a-a21e-991e51531838" />
 
+[Claude.ai theme.json](https://github.com/j5onrf/rs-agent)
 <img alt="screenshot-2026-12-16_11-38-21-1-default-rounded" src="https://github.com/user-attachments/assets/baa41bb5-02c4-43e5-983d-4299f4bbdf66" />
 <br><br>
 
