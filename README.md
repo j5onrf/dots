@@ -13,15 +13,20 @@ Every theme lives in its own `.json` file, so you can change colors, borders, co
 
 RailBot is made for me. Try the [live demo](https://j5onrf.github.io/railbot/) and make it for you.
 
+[RailBot Standalone App](https://github.com/j5onrf/railbot)
 <img alt="screenshot-2026-12-15_11-13-01-1-default-rounded" src="https://github.com/user-attachments/assets/39a26f58-39b5-4a2c-8073-13fa2b08c944" />
 
+[Built on Rs-Agent CLI](https://github.com/j5onrf/rs-agent)
 <img alt="screenshot-2026-12-16_11-23-19-1-default-rounded" src="https://github.com/user-attachments/assets/c82eccbe-bc2e-4b8a-a21e-991e51531838" />
 
-</details>
+<img alt="screenshot-2026-12-16_11-38-21-1-default-rounded" src="https://github.com/user-attachments/assets/baa41bb5-02c4-43e5-983d-4299f4bbdf66" />
+<br><br>
 
 </details>
 
-<details open><summary>(2026-Oct23) Noctalia v5.4 <sup> left autohide rail</sup></summary>
+</details>
+
+<details><summary>(2026-Oct23) Noctalia v5.4 <sup> left autohide rail</sup></summary>
 <p>
     
 <img alt="2026-10-23_17-23-35" src="https://github.com/user-attachments/assets/e5aa1778-3e8f-419c-bc41-4e26ac6cb549" />
@@ -370,10 +375,13 @@ https://github.com/j5onrf/dots/blob/main/waybar/Screenshot%20Archive/Screenshots
 
 # Ai<sup> local-ai</sup>
 
-(2026-May-26) [Rs-Agent + Rs Rail <sup> beta</sup> ](https://j5onrf.github.io/rs-agent/) 
-<h1><a href="https://github.com/j5onrf/rs-agent"><img alt="Rs-Agent" src="https://github.com/j5onrf/j5onrf/blob/main/assets/logo.svg" width="36" height="36" /></a> Rs-Agent &nbsp;&nbsp;<a href="https://github.com/j5onrf/rs-agent"><img alt="rs-rail" src="https://github.com/j5onrf/j5onrf/blob/main/assets/rs-agent-rail.svg" width="36" height="36" /></a> RS Rail</h1>
+(2026-May-26) [Rs-Agent + RailBot <sup> rust ui</sup> ](https://j5onrf.github.io/rs-agent/) 
+<h1><a href="https://github.com/j5onrf/rs-agent"><img alt="Rs-Agent" src="https://github.com/j5onrf/j5onrf/blob/main/assets/logo.svg" width="36" height="36" /></a> Rs-Agent &nbsp;&nbsp;<a href="https://github.com/j5onrf/rs-agent"><img alt="rs-rail" src="https://github.com/j5onrf/j5onrf/blob/main/assets/rs-agent-rail.svg" width="36" height="36" /></a> RailBot</h1>
 
 ---
+
+<details><summary>2026_Dec_Archived</summary>
+<p>
 
 # Quickshell
 
@@ -412,6 +420,8 @@ https://github.com/j5onrf/dots/blob/main/waybar/Screenshot%20Archive/Screenshots
 
 
 `ML4W < v2.12.1`
+
+</details>
 
 ---
 
