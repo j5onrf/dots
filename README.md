@@ -4,7 +4,7 @@
 <summary>(2026-Dec15) <picture><source media="(prefers-color-scheme: dark)" srcset="https://github.com/user-attachments/assets/78fb4036-08d1-4de4-8382-0de8eafc34b1"><source media="(prefers-color-scheme: light)" srcset="https://github.com/user-attachments/assets/da9106c9-308b-4f6e-bc08-4951fc613c40"><img src="https://github.com/user-attachments/assets/da9106c9-308b-4f6e-bc08-4951fc613c40" width="18" height="18" align="absmiddle" alt="" /></picture>&nbsp;Railbot <sup>Rust UI</sup></summary>
 <p>
 
-[RailBot](https://github.com/j5onrf/railbot) is built on the [rs-agent](https://github.com/j5onrf/rs-agent) CLI as a standalone ~7.8 MiB Rust binary. Python is not as fast, and there is no need for heavy Tauri or React. Security and local-first come first.
+[RailBot](https://github.com/j5onrf/railbot) is built on the [rs-agent](https://github.com/j5onrf/rs-agent) CLI as a standalone ~7.8 MiB Rust binary. No need for heavy Tauri or React. Security and local-first come first.
 
 It embeds `ui.html` (~347 KB) straight into the binary with no npm, no bundler, and no external fonts or CDN calls. Startup is under 1 ms, serving the UI averages 0.25 ms (0.21 to 0.44 ms), and idle memory is 8.36 MiB.
 
